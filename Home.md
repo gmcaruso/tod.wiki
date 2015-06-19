@@ -1,9 +1,9 @@
 #Tod wiki!
 
 **Integrantes**
-- Adrian Juri 
-- Leonardo Agustín Alonso y Vega
-- Gabriel Caruso
+- Adrian Juri *juri.adrian@gmail.com*
+- Leonardo Agustín Alonso y Vega *leoalonsoyvega@gmail.com*
+- Gabriel Caruso *gabrielmcaruso@gmail.com*
 
 **Links de utilidad**
 - [Repositorio](https://github.com/gmcaruso/tod)
